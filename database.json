@@ -1,0 +1,93 @@
+{
+  "batches": [
+    {
+      "id": "7b40",
+      "course": "full stack",
+      "date": "2025-10-08",
+      "timings": "10am-12pm",
+      "duration": "75 days",
+      "trainer": "kamal"
+    },
+    {
+      "id": "9190",
+      "course": "MERN STACK",
+      "date": "2025-10-08",
+      "timings": "9am-11am",
+      "duration": "60 days",
+      "trainer": "vamshi"
+    }
+  ],
+  "courses": [
+    {
+      "id": "e471",
+      "courseName": "Java Full Stack ",
+      "imagePath": "https://techamdavad.com/web/image/product.template/42/image_1024?unique=4e106bd",
+      "skillsList": "Html Css JavaScript,Bootstrap,jquery,Java,sql,raect",
+      "description": "Hyderabad IT Trainings offers affordable Java Full Stack Development Classroom Training in Hyderabad & Java Full Stack Developer Course Online Training by Industry experts. Our Java full stack developer course Includes from basic to advanced level concepts. We have designed our Full Stack Java Developer Course content based on students requirement to achieve their goal. We are one of the leading Java Full Stack Training Institutes in Hyderabad."
+    },
+    {
+      "id": "0423",
+      "courseName": "Python Full Stack",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStPp0eJMzLTpHxgVYYnHu3ybr_A0Q3dkmRTw&s",
+      "skillsList": "Python,Html,css,javascript,sql,react",
+      "description": "Hyderabad IT Trainings offers affordable Python Full stack development classroom training in Hyderabad Madhapur & Python full stack developer course online training by Industry experts. Our Python full stack course Includes from basic to advanced level concepts. We have designed our Python full stack developer course content based on students' requirements to achieve their goal. We are one of the leading Python full stack training Institutes in Hyderabad Madhapur."
+    },
+    {
+      "id": "f757",
+      "courseName": "UI ",
+      "imagePath": "data:image/jpeg;base64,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",
+      "skillsList": "Html Css javascript React Jquery ",
+      "description": "UI Development (User Interface Development) is the development of websites, web applications. User Interface plays a key role in the software development life cycle. Our UI Developer Course in Hyderabad is designed for beginners, working professionals. UI Developer Course makes you learn the complete concepts of UI technologies right from basics to advanced level. In this UI Development course we cover HTML, CSS, Bootstrap, Javascript, JQuery, ReactJS, Redux with live projects.\n\n "
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "a48e",
+      "studentName": "KRISHNA",
+      "mobile": "8197267176",
+      "email": "srinivasramadevi30@gmail.com",
+      "course": "",
+      "message": "interested"
+    },
+    {
+      "id": "051b",
+      "studentName": "vamshi",
+      "mobile": "6361790400",
+      "email": "vamshikrishnad106@gmail.com",
+      "course": "",
+      "message": "interested"
+    },
+    {
+      "id": "9c6a",
+      "studentName": "madan vs",
+      "mobile": "9876789543",
+      "email": "madanvs08@gmail.com",
+      "course": "",
+      "message": "interested"
+    },
+    {
+      "id": "ec6b",
+      "studentName": "vamshi krishna ",
+      "mobile": "8254267624",
+      "email": "srinivasramadevi30@gmail.com",
+      "course": "",
+      "message": ""
+    },
+    {
+      "id": "032b",
+      "studentName": "praveen ns",
+      "mobile": "6364221379",
+      "email": "praveenswamy10@gmail.com",
+      "course": "",
+      "message": ""
+    },
+    {
+      "id": "9526",
+      "studentName": "spoorthi",
+      "mobile": "8884865582",
+      "email": "spoorthid1002@gmail.com",
+      "course": "",
+      "message": "interested"
+    }
+  ]
+}
